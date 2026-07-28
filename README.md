@@ -1,5 +1,4 @@
 
-仿Linux命令行式的浏览器主页终端
 # IndexWeb - 浏览器主页终端
 
 <p align="center">
