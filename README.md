@@ -68,7 +68,6 @@
 | `wangyiyun` | 网易云搜索 | - |
 | `geng` | 梗搜索 | xiaoji |
 | `codenav` | 编程资源搜索 | - |
-| `fsearch` | 编程导航搜索 | - |
 
 ### 空间管理
 
